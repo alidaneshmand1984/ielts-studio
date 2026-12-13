@@ -68,7 +68,14 @@ ielts-studio/
 
 ## Running on iPhone, Android & Web
 
-### Prerequisites
+### Instant Install on iPhone (PWA — No App Store Needed)
+- **Live iPhone / Android PWA Link:** https://alidaneshmand1984.github.io/ielts-studio/
+- **Install on iPhone**:
+  1. Open https://alidaneshmand1984.github.io/ielts-studio/ in **Safari** on your iPhone.
+  2. Tap the **Share** button (square with upward arrow) at the bottom of Safari.
+  3. Tap **Add to Home Screen** → **Add**. It launches fullscreen with its own IELTS Studio icon and offline support.
+
+### Local Development Prerequisites
 - Node.js 20+ (`npm`)
 - **Expo Go** installed on your iPhone (App Store) or Android phone (Google Play)
 
