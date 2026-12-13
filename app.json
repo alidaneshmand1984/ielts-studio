@@ -1,17 +1,32 @@
 {
   "expo": {
-    "name": "ielts-studio",
+    "name": "IELTS Studio",
     "slug": "ielts-studio",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
+    "scheme": "ieltsstudio",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1E2A5E"
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ieltsstudio.app",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "IELTS Studio uses your microphone to record Speaking mock interviews and 60-second fluency sprints for pronunciation, pacing, and band feedback."
+      }
     },
     "android": {
+      "package": "com.ieltsstudio.app",
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ],
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#1E2A5E",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -19,7 +34,17 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow IELTS Studio to record your Speaking practice responses for IELTS band feedback."
+        }
+      ]
+    ]
   }
 }
