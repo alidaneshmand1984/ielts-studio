@@ -74,7 +74,7 @@ ielts-studio/
 
 ### Quick Start
 ```bash
-git clone https://github.com/<your-username>/ielts-studio.git
+git clone https://github.com/alidaneshmand1984/ielts-studio.git
 cd ielts-studio
 npm install
 npx expo start
